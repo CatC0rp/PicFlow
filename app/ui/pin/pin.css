@@ -1,0 +1,22 @@
+.pf-pin {
+  --pf-pin-size: 350px;
+}
+
+.pf-pin {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  width: var(--pf-pin-size);
+  height: var(--pf-pin-size);
+  background-color: grey;
+  border-radius: var(--pf-border-radius);
+  padding: var(--pf-h-padding) var(--pf-v-padding);
+}
+
+.pf-pin .pf-button {
+  display: none;
+}
+
+.pf-pin:hover .pf-button {
+  display: block;
+}

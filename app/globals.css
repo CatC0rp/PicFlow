@@ -1,5 +1,12 @@
 @import "tailwindcss";
 
+@import "./ui/style/colors.css";
+@import "./ui/style/sizing.css";
+@import "./ui/style/typography.css";
+
+@import "./ui/button/button.css";
+@import "./ui/pin/pin.css";
+
 :root {
   --background: #ffffff;
   --foreground: #171717;
