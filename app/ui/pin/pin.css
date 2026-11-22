@@ -20,3 +20,9 @@
 .pf-pin:hover .pf-button {
   display: block;
 }
+
+.pf-pin-group {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}

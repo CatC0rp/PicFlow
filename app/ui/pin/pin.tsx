@@ -17,3 +17,15 @@ export function Pin({
     </div>
   );
 }
+
+export function PinGroup({
+  children,
+  className,
+  ...props
+}: React.ComponentProps<"div">) {
+  return (
+    <div className={clsx("pf-pin-group", { className })} {...props}>
+      {children}
+    </div>
+  );
+}

@@ -1,9 +1,11 @@
-import { Pin } from "./ui/pin/pin";
+import { Pin, PinGroup } from "./ui/pin/pin";
 
 export default function Home() {
   return (
-    <div>
-      <Pin></Pin>
-    </div>
+    <PinGroup>
+      {Array.from({ length: 15 }, (_, i) => (
+        <Pin key={i}/>
+      ))}
+    </PinGroup>
   );
 }
