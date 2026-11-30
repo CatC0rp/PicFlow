@@ -1,6 +1,7 @@
 .pf-button {
   --pf-button-default-color: var(--rose-400);
-  --pf-button-hover-color: var(--rose-500);
+  --pf-button-hover-color: var(--rose-300);
+  --pf-button-on-click-color: var(--rose-500);
   --pf-button-text-color-default: var(--white);
 }
 
@@ -16,4 +17,12 @@
 
 .pf-button:hover {
   background-color: var(--pf-button-hover-color);
+}
+
+.pf-button:active {
+  background-color: var(--pf-button-on-click-color);
+}
+
+.pf-button:disabled {
+  /*Add or delete later*/
 }
